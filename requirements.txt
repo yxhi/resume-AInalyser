@@ -1,0 +1,6 @@
+streamlit
+langchain>=0.0.300
+chromadb
+openai
+python-dotenv
+tqdm

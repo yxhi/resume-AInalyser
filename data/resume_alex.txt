@@ -1,0 +1,7 @@
+Alex Tan
+Software Engineer
+Experience:
+- Backend developer at DataFlow (2 years): built REST APIs in Go, designed microservices, implemented queue-based processing with RabbitMQ.
+- Backend at WebCore (1 year): Python services, unit and integration tests, CI/CD pipelines.
+Skills: Go, Python, REST, Docker, Kubernetes, SQL, Redis
+Education: BSc Computer Science in National University of Singapore

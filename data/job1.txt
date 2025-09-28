@@ -1,0 +1,11 @@
+Full Stack Software Engineer
+Responsibilities:
+Design and develop resilient and scalable software solutions for Hybrid environments (Private cloud, Public cloud, On-Premises, Mobile, Desktop)
+Incorporate non-functional requirements including telemetry, monitoring, alerting, and log aggregation into software solutions
+Work with technology stacks, like Node.Js, Python, Java, .Net, React, Angular, MySQL, NoSQL, and relational databases (Oracle, SQLServer)
+Requirements:
+- Software developer experience (Go/Java/Python)
+- Strong data structures & algorithms basics
+- Familiar with cloud (AWS) and serverless concepts
+Nice to have:
+- Experience with vector databases, retrieval systems, or NLP

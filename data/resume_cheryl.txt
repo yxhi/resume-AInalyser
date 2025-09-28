@@ -1,0 +1,7 @@
+Cheryl Lim
+Senior Software Engineer
+Experience:
+- Platform engineer at CloudServe (4 years): microservices in Java, AWS Lambda, DynamoDB, event-driven designs.
+- Research assistant (NLP): created text similarity pipelines, used embeddings for search.
+Skills: Java, AWS, Serverless, Embeddings, Vector DBs, NLP, SQL
+Education: MSc Computer Science at MIT
