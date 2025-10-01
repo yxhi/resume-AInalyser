@@ -1,0 +1,9 @@
+Name: Victor Ng
+Role: Data Engineer
+Experience:
+
+Data Engineer at Streamly (3 years): batch and streaming pipelines with Spark and Flink.
+
+DataOps at InfoGrid (1 year): data lake management with Hadoop and Hive.
+Skills: Python, Scala, Apache Spark, Flink, Hadoop, SQL, Airflow
+Education: BSc Computer Science, University of Sydney

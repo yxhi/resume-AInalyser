@@ -1,0 +1,9 @@
+Name: John Tan
+Role: Mobile Developer
+Experience:
+
+Android Engineer at MobileEdge (3 years): Kotlin, Jetpack Compose, REST API integration.
+
+iOS Engineer at SwiftApps (1 year): SwiftUI, CoreData, push notifications.
+Skills: Kotlin, Java, Swift, SwiftUI, Firebase, REST, Git
+Education: BSc Computer Science, University of Melbourne

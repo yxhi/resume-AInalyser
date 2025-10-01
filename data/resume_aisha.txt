@@ -1,0 +1,9 @@
+Name: Aisha Rahman
+Role: Backend Engineer
+Experience:
+
+Backend Developer at PayStream (4 years): built microservices in Java Spring Boot, integrated Kafka event streams.
+
+Database Engineer at DataBank (1 year): query optimization, schema design in PostgreSQL.
+Skills: Java, Spring Boot, Kafka, PostgreSQL, Redis, Docker, Kubernetes
+Education: BEng Software Engineering, Monash University

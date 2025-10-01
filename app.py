@@ -38,6 +38,14 @@ st.header("Job Description")
 default_jd = ""
 jd_text = st.text_area("Paste job description here:", value=open("data/job1.txt").read() if os.path.exists("data/job1.txt") else default_jd, height=200)
 
+uploaded_files = st.sidebar.file_uploader("Upload candidate resumes (.pdf/.txt)", type=["txt", "pdf"], accept_multiple_files=True)
+if uploaded_files:
+    for uploaded in uploaded_files:
+        file_path = os.path.join("data", uploaded.name)
+        with open(file_path, "wb") as f:
+            f.write(uploaded.getbuffer())
+    st.sidebar.success("Uploaded resumes saved. Please rebuild index.")
+
 st.header("Evaluate candidates")
 selected = st.multiselect("Select candidates to evaluate", candidates, default=candidates)
 
@@ -50,6 +58,17 @@ if st.button("Evaluate") and jd_text.strip():
                 results.append(res)
             except Exception as e:
                 results.append({"candidate": cand, "error": str(e)})
+                
+    # Sort candidates by score
+    results = sorted(results, key=lambda r: r.get("score", 0), reverse=True)
+
+    # Highlight the best aligned candidate
+    valid_results = [r for r in results if "score" in r]
+    if valid_results:
+        best = max(valid_results, key=lambda r: r["score"])
+        #best = results[0]
+        st.success(f"Best Match: {best['candidate']} (Score: {best['score']})")
+
     # Display results
     for r in results:
         st.subheader(f"{r.get('candidate')}")
@@ -68,8 +87,3 @@ if st.button("Evaluate") and jd_text.strip():
             for q in r.get("suggested_interview_questions", []):
                 st.write("- " + q)
             st.write("---")
-            st.write("Retrieved snippets (evidence):")
-            for snip in r.get("_retrieved_snippets", []):
-                st.write(f"**Source:** {snip.get('source')}")
-                st.write(snip.get("text"))
-                st.write("")
